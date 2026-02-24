@@ -6,7 +6,8 @@ header {
     height: 75px;
     z-index: 10;
     background-color: darkslategray;
-    text-align: center;    
+    text-align: center;
+    min-width: 650px;
 }
 
 header ul {
@@ -55,6 +56,24 @@ ul li ul.dropdown li{
     display: inline-block;
 }
 
+#header-color-btn-sml {
+    display: none;
+}
+
+@media (max-width: 480px) {
+    header ul {
+        padding: 0 10px;
+    }
+
+    #header-color-btn {
+        display: none;
+    }
+
+    #header-color-btn-sml {
+        display: inline-block;
+    }
+}
+
 /* MAIN */
 
 
@@ -73,6 +92,11 @@ section {
     flex-direction: column;
     align-items: center;
     width: 100%;
+}
+
+form {
+    width: 100%;
+    max-width: 800px;
 }
 
 textarea {
