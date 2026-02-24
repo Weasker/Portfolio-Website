@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="contactStyle.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <ul>
+            <li><a href="index.html">About me</a></li>
+            <li><a href="">My projects</a>
+                <ul class="dropdown">
+                    <li><a href="#">Travel Website</a></li>
+                    <li><a href="#">Random Phrase</a></li>
+                </ul>
+            </li>
+            <li><a href="">Skills</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div id="header-color-btn"><button>Change header color!</button></div>
+    </header>
+    <!-- MAIN -->
+    <main>
+        <section>
+            <h1>Send me a message!</h1>
+            <hr>
+            <form action="page_not_created.php" method="POST">
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="10"
+                    placeholder="Type whatever you want here"
+                    minlength="50"
+                    maxlength="1000">
+                </textarea>
+                <hr>
+                <input type="submit">
+            </form>            
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
